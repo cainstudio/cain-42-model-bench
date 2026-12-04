@@ -1,0 +1,16 @@
+{
+ "schema": "cain42.model-bench.manifest.v1",
+ "bundle_name": "human-eval-haiku-4-5-2026-12-04",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "generated_at": "2026-12-04T17:48:52Z",
+ "files": {
+  "REPORT.json": "72f040d48ac2686b87c5ed13eeff1574c80d81f9b3321c0210d77c7aa9f0a5be",
+  "REPORT.md": "099074a682692c01d9f05966901635054592fbba34f91bf834c8eb7d3649624c",
+  "prereg.json": "75042edd833f8d4b0dd15895e07d6106081aedad4825c5bf0f2c68e8add21e3f",
+  "rows.jsonl": "2935c9bf66c05f57b96bb76e767cbb92849f28c38813b44ff9d8098cb8013e47",
+  "signed_fixes.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "spend.json": "ce347a60cf114512a3020848b7771d82dfb8ba8c75ee4db09ffd7363d817efd6",
+  "verify_bench_offline.py": "88815c2682727dd80b6eafc83c8199f6ecf92edb350287429c8c7919091b3c99"
+ }
+}

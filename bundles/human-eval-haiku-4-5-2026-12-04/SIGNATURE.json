@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.signature.v1",
+ "algorithm": "ed25519",
+ "bundle_name": "human-eval-haiku-4-5-2026-12-04",
+ "merkle_root": "0223cf33794d75ba9f73e6c4fe3dfa1c634f58968dc4276c6f0507556bb34b68",
+ "manifest_sha256": "ae91f470346c280f73fd76b92cd2f5cde3633600e5d8a08c95d4296ee9597d9f",
+ "public_key": "b2e01cf31e68d74b01f615f6f2cea078b77afa8a5d925099fd795cc37ffec275",
+ "signature": "b36f6de55f852007628316e0a2c81008a7f3f83ce2c9a2cf0c8f3e899343e30fd16bb3aca057aa1da7af0b7833365f7d6dd472b9d83902afe556ab518138a208",
+ "signed_at": "2026-12-04T17:48:52Z"
+}

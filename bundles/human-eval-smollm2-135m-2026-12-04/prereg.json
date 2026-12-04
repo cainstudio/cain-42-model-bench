@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.model-bench.preregistration.v1",
+ "study": "humaneval-smollm2-135m",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "frozen_at": "2026-12-04T18:23:51Z",
+ "benchmark": "HumanEval official, first 20 tasks in declared order",
+ "dataset_sha256": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef",
+ "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+ "model_provider": "local (transformers, CPU)",
+ "temperature": 0.0,
+ "max_new_tokens": 192,
+ "budget_cap_usd": 0.0,
+ "stopping_rule": "stop at 20 tasks or 2400s; publish partial",
+ "arms": {
+  "anthropic_raw": "one generation; official tests",
+  "cain_governed": "one fix on failure; official tests; signed fix"
+ },
+ "independent_proof": "official HumanEval test",
+ "prereg_sha256": "94da8f953aeaddaf03c2841cd89f2899e799e7520b38e0bdc287e25264332e4f"
+}

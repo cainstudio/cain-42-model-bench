@@ -1,0 +1,26 @@
+{
+ "schema": "cain42.model-bench.preregistration.v1",
+ "study": "humaneval-haiku-4-5",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "frozen_at": "2026-12-04T17:48:52Z",
+ "benchmark": "HumanEval official 164",
+ "dataset_sha256": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef",
+ "model_id": "claude-haiku-4-5-20251001",
+ "model_provider": "Anthropic",
+ "temperature": 0.0,
+ "max_tokens": 512,
+ "system_prompt": "You are a careful Python programmer. Output only the complete Python code in one ```python block. Do not include tests, explanations or markdown outside the block.",
+ "task_order": "official order, all 164",
+ "budget_cap_usd": 2.0,
+ "pricing_usd_per_million": {
+  "input": 0.8,
+  "output": 4.0
+ },
+ "stopping_rule": "stop before a call that would exceed the cap; publish partial; no top-up",
+ "arms": {
+  "anthropic_raw": "one generation; official tests",
+  "cain_governed": "one fix on failure; a fix counts only if official tests pass and the record is Ed25519-signed"
+ },
+ "independent_proof": "official HumanEval test",
+ "prereg_sha256": "c2f5d2d45e4215fdea17bd588c74f252a0159945a576915556eb1f634a2c1fcd"
+}

@@ -1,0 +1,16 @@
+{
+ "schema": "cain42.model-bench.manifest.v1",
+ "bundle_name": "human-eval-smollm2-135m-2026-12-04",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "generated_at": "2026-12-04T18:23:51Z",
+ "files": {
+  "REPORT.json": "79afa0303a4eab48574da92824c9f02a6256e7636b7840a4bd28f0e2d6fb430b",
+  "REPORT.md": "ca83fbe0aa59a3635d4958ea92ff0e54038e76b327beba4a8344c4fa7e14a830",
+  "prereg.json": "6c6bbc600c91323507090158a6dfb5ec914be03a46de03d1d9611e76e64e703a",
+  "rows.jsonl": "9b852d1391b67182c982e25ade5385bbe3a3e3de3f5cc8a779c088be9dc6cf0c",
+  "signed_fixes.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "spend.json": "ddae9d08a739f09c2fe90ad220a752425111d55a0f935ace5bd8794bbe8d7bc0",
+  "verify_bench_offline.py": "b5a143789c609930cdddb36156553af901e985a2e9e13ee32522d7859f2cf56d"
+ }
+}

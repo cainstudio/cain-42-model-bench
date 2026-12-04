@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.signature.v1",
+ "algorithm": "ed25519",
+ "bundle_name": "human-eval-opus-4-6-2026-12-04",
+ "merkle_root": "795c4997667808693c8db3ca68ee5135be28579b0082cb465ccb845d0ef644c5",
+ "manifest_sha256": "8199c8c62a93255cb447d744ef8076f8556b58cee4384f88680a9aad03e0ddec",
+ "public_key": "1deeeb08f2f75b12bccc218611d83bff4d6b03851b07f48fbfc97698e29a1344",
+ "signature": "a2e2f625aada78c84034dc0b133df6bdaccb0524dbd7afad9e508888ba22587870a73ffeef0c87684fc8c3e2c506ebeaa4460b4ce26b2fca488cb5192d90580e",
+ "signed_at": "2026-12-04T17:29:48Z"
+}

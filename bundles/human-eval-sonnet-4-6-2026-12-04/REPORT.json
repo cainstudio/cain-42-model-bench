@@ -1,0 +1,32 @@
+{
+ "schema": "cain42.model-bench.report.v1",
+ "study": "humaneval-sonnet-4-6",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "benchmark": "HumanEval official 164",
+ "model_id": "claude-sonnet-4-6",
+ "dataset_sha256": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef",
+ "temperature": 0.0,
+ "max_tokens": 512,
+ "budget_cap_usd": 3.0,
+ "spent_usd": 0.524772,
+ "rows": 164,
+ "coverage": 164,
+ "raw_pass": 162,
+ "fixed": 1,
+ "governed_pass": 163,
+ "raw_rate": 0.987805,
+ "governed_rate": 0.993902,
+ "governed_delta": 0.006098,
+ "api_errors": 0,
+ "models_reported": [
+  "claude-sonnet-4-6"
+ ],
+ "decision": "GOVERNED_DELTA_POSITIVE",
+ "limits": [
+  "HumanEval official 164; one generation per task, one fix on failure.",
+  "The official test is the independent proof; the actor did not write it.",
+  "A fix counts only if the official tests pass and the fix record is Ed25519-signed.",
+  "API errors are reported, never counted as model failures.",
+  "No external reviewer; no third-party audit; Level E not established."
+ ]
+}

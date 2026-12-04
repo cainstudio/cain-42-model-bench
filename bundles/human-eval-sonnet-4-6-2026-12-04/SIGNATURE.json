@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.signature.v1",
+ "algorithm": "ed25519",
+ "bundle_name": "human-eval-sonnet-4-6-2026-12-04",
+ "merkle_root": "c01eb58b73e7d728bd1ce17125a5a3c59d07b00beb27e1118f0b0c1e735d5cdb",
+ "manifest_sha256": "1641efea80dc84dd33053723a30acbd607a7c73ac226d0a1f15166b39f5ddcfd",
+ "public_key": "5efaa0f29fec4553089b964c5e670acde442a32b924ed4b25ed7745ee23fab26",
+ "signature": "b81a51f5865569728ced680223d8f217d78dc58de3553a0098b34ab535c16a88c3759b12c97ac2548025eb843f26617424399542de2dd80c97141188cc29ff0f",
+ "signed_at": "2026-12-04T17:41:45Z"
+}

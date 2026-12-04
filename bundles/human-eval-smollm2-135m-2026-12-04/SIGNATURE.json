@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.signature.v1",
+ "algorithm": "ed25519",
+ "bundle_name": "human-eval-smollm2-135m-2026-12-04",
+ "merkle_root": "884ed9997e8730bb90a0950eb33660eec437b9ba2d03baa12e6294854a64d9bc",
+ "manifest_sha256": "2861b7c6d4a41528c94cdbbb9f29cca194fb48d6e4875e00b3eb14449c83cf90",
+ "public_key": "845308b329d248e6e04c5c99152afe7f3e0c60470ff12ef23c00a3685862c2c7",
+ "signature": "2913d451bf24b5cf8f67ee68911f218a62916cf36c69793852b7f2a44e6736d1e7c459063544966f69964c39f99d5af8ad1b84c702ddc8dcb44358539544ee08",
+ "signed_at": "2026-12-04T18:23:51Z"
+}

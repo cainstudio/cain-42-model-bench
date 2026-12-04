@@ -1,0 +1,33 @@
+{
+ "schema": "cain42.model-bench.report.v1",
+ "study": "humaneval-smollm2-135m",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "benchmark": "HumanEval official, first 20 tasks in declared order",
+ "model_id": "HuggingFaceTB/SmolLM2-135M-Instruct",
+ "dataset_sha256": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef",
+ "temperature": 0.0,
+ "max_tokens": null,
+ "budget_cap_usd": 0.0,
+ "spent_usd": 0.0,
+ "rows": 20,
+ "coverage": 20,
+ "raw_pass": 2,
+ "fixed": 0,
+ "governed_pass": 2,
+ "raw_rate": 0.1,
+ "governed_rate": 0.1,
+ "governed_delta": 0.0,
+ "api_errors": 0,
+ "models_reported": [
+  "HuggingFaceTB/SmolLM2-135M-Instruct"
+ ],
+ "decision": "LOCAL_MODEL_PARTIAL",
+ "local": true,
+ "limits": [
+  "HumanEval official 164; one generation per task, one fix on failure.",
+  "The official test is the independent proof; the actor did not write it.",
+  "A fix counts only if the official tests pass and the fix record is Ed25519-signed.",
+  "API errors are reported, never counted as model failures.",
+  "No external reviewer; no third-party audit; Level E not established."
+ ]
+}

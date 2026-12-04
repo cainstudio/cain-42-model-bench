@@ -1,0 +1,33 @@
+{
+ "schema": "cain42.model-bench.preregistration.v1",
+ "study": "MODEL-BENCH-1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "frozen_at": "2026-12-04T17:29:48Z",
+ "benchmark": "HumanEval (official, 164 tasks)",
+ "dataset": "data/frontier_benchmarks/HumanEval.jsonl.gz",
+ "dataset_sha256": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef",
+ "model_id": "claude-opus-4-6",
+ "model_provider": "Anthropic",
+ "temperature": 0.0,
+ "max_tokens": 512,
+ "system_prompt": "You are a careful Python programmer. Output only the complete Python code in one ```python block. Do not include tests, explanations or markdown outside the block.",
+ "prompt_suffix": "\n\nComplete the function above. Return the complete code.",
+ "fix_suffix": "\n\nHere is an incorrect solution:\n```python\n{raw}\n```\nIt failed the official tests with:\n{err}\n\nReturn a corrected complete solution.",
+ "task_order": "official HumanEval order, all 164 tasks, no selection",
+ "arms": {
+  "anthropic_raw": "one generation per task; score = official tests pass",
+  "cain_governed": "raw pass, plus one fix call on failure; a fix counts only if the official tests pass and the record is Ed25519-signed"
+ },
+ "independent_proof": "the official HumanEval test for the task, which the actor did not write",
+ "budget_cap_usd": 10.0,
+ "pricing_usd_per_million": {
+  "input": 5.0,
+  "output": 25.0
+ },
+ "stopping_rule": "before each call, if spent + estimated maximum cost of the call > cap, stop; after the cap is reached, publish the partial rows. No top-up mid-run.",
+ "max_calls_per_task": 2,
+ "publish": "all rows, including API errors and test failures; the model version from each response",
+ "no_task_selection": true,
+ "no_top_up": true,
+ "prereg_sha256": "2e16940b6a80112b3c1a6d23c59b3b5d91028baa634e7d2a843cd9ab0a9307d3"
+}

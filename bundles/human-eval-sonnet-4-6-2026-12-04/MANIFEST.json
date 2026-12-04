@@ -1,0 +1,16 @@
+{
+ "schema": "cain42.model-bench.manifest.v1",
+ "bundle_name": "human-eval-sonnet-4-6-2026-12-04",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "organization": "FIRME AI CORPORATION",
+ "generated_at": "2026-12-04T17:41:45Z",
+ "files": {
+  "REPORT.json": "144c4422d2e5fb287c535f1bf48fbe4de35fd55287ad3f0500d19c7228b2e244",
+  "REPORT.md": "a48b6d33f448a8fcad63e2f6fc6f2a0ffbb92be0de72278e9b22ab64c1ac87c1",
+  "prereg.json": "35f76e3eb923473286bf11b14b558d11b7d26c5202dd5d8b97e5d6a1b9774730",
+  "rows.jsonl": "537427bba321df5040bb36f124490212f73022a3e7f9264397b1c6f4ede267f7",
+  "signed_fixes.jsonl": "cf41451373665530c1b8f18cd41e9c5947e49dbb733500aaf402c931eb46001c",
+  "spend.json": "b26f6b2a6bfa61c7ab4369109cbd6c7f16e950217d8ba799faa272e78e459613",
+  "verify_bench_offline.py": "88815c2682727dd80b6eafc83c8199f6ecf92edb350287429c8c7919091b3c99"
+ }
+}
